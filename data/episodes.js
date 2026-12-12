@@ -1,6 +1,28 @@
 // Episodes. Copy any object to add one; the site sorts by date. Shows with no episodes yet still appear in the sidebar and show list.
 // Transcripts live in data/transcripts/<episode id>.json (fetched by tools/fetch-transcripts.js on GitHub; tools/transcribe.py for clean ones). Run `node tools/check-data.js` before committing.
 const EPISODES = [
+  { id: "dl-xzD_GCxz1MI", show: "disruption", format: "Interview", date: "2026-12-11", duration: 18,
+    title: "It Takes a Village: A Lesson from a Community Village CEO",
+    summary: "Once a year, Keystone Innovation District CEO Kevin McGinnis steps out from behind the host chair to share what a year of conversations on The Disruption Lab taught him about Kansas City startups, innovation, and entrepreneurship, and what he is most excited about for 2027.",
+    topics: [],
+    people: [{ n: "Kevin McGinnis", r: "Host" }],
+    youtube: "xzD_GCxz1MI",
+    notes: {
+      takeaways: [],
+      chapters: [],
+      links: []
+    } },
+  { id: "dl-2v3z51D4iCA", show: "disruption", format: "Interview", date: "2026-12-11", duration: 18,
+    title: "It Takes a Village: A Lesson from a Community Village CEO",
+    summary: "The ribbon-cutting is the cheapest moment in a company's life. The real test is what happens after: whether the support, the capital, and the community are still there on day two, day three, and day four.",
+    topics: [],
+    people: [{ n: "Kevin McGinnis", r: "Host" }],
+    youtube: "2v3z51D4iCA",
+    notes: {
+      takeaways: [],
+      chapters: [],
+      links: []
+    } },
   { id: "dl-RRru7w_ccTA", show: "disruption", format: "Interview", date: "2026-11-27", duration: 40,
     title: "From \"Who, Us?\" to Swagger: What the World Cup Really Built in Kansas City",
     summary: "In 2000, building a global company from Kansas City sounded like a punchline. Investors wouldn't back what they couldn't touch, and the city's biggest barrier wasn't talent or money. It was belief.",
