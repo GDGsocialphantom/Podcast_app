@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T06:38:29.243Z",
+  "last_run": "2026-12-12T05:45:56.675Z",
   "credits_used_total": 11,
   "episodes": {
     "dl-iFsQtIyEXys": {
@@ -141,6 +141,11 @@
       "status": "ok",
       "checked": "2026-12-01T03:57:37.883Z",
       "credits_used": 1
+    },
+    "dl-xzD_GCxz1MI": {
+      "status": "credits_exhausted",
+      "checked": "2026-12-12T05:45:56.675Z",
+      "credits_used": 0
     }
   }
 }

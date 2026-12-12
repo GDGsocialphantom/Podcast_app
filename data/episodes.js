@@ -7,11 +7,7 @@ const EPISODES = [
     topics: [],
     people: [{ n: "Kevin McGinnis", r: "Host" }],
     youtube: "xzD_GCxz1MI",
-    notes: {
-      takeaways: [],
-      chapters: [],
-      links: []
-    } },
+    notes: { takeaways: [], chapters: [], links: [["Read the impact report", "https://gdgsocialphantom.github.io/KeystoneImpactReport2026/root/#page/1"], ["Learn more", "https://www.keystonedistrict.org/"]] } },
   { id: "dl-2v3z51D4iCA", show: "disruption", format: "Interview", date: "2026-12-11", duration: 18,
     title: "It Takes a Village: A Lesson from a Community Village CEO",
     summary: "The ribbon-cutting is the cheapest moment in a company's life. The real test is what happens after: whether the support, the capital, and the community are still there on day two, day three, and day four.",
