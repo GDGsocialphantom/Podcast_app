@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-14T03:43:13.950Z",
+  "last_run": "2026-12-15T09:58:56.231Z",
   "shows": {
     "disruption": {
       "playlist": "PL79s92JUJmRMr-oTVX0SSH10CoYGmTsyU",
-      "checked": "2026-12-14T03:43:13.494Z",
+      "checked": "2026-12-15T09:58:55.722Z",
       "in_playlist": 192,
       "added": 0,
       "skipped_short": 0,
@@ -14,7 +14,7 @@
     },
     "eko": {
       "playlist": "UUe5jHdr7RCKLD5h7UFd_GYA",
-      "checked": "2026-12-14T03:43:13.737Z",
+      "checked": "2026-12-15T09:58:55.988Z",
       "in_playlist": 14,
       "added": 0,
       "skipped_short": 9,
@@ -25,7 +25,7 @@
     },
     "sessions": {
       "playlist": "UUW6FhzluqAlvkWrObXiWpcA",
-      "checked": "2026-12-14T03:43:13.950Z",
+      "checked": "2026-12-15T09:58:56.231Z",
       "in_playlist": 43,
       "added": 0,
       "skipped_short": 0,
